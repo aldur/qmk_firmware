@@ -19,3 +19,13 @@ SRC = \
 	ap2_led.c \
 	protocol.c \
 	rgb_driver.c \
+
+# Required for overrides
+KEY_OVERRIDE_ENABLE = yes
+
+# Required for  🌐︎ key.
+# WARNING:
+# This frees up one more endpoint, but it can prevent the keyboard working in
+# some BIOSes, as they do not implement Boot Keyboard protocol switching.
+# https://docs.qmk.fm/config_options
+KEYBOARD_SHARED_EP = yes
